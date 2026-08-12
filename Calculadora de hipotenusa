@@ -1,0 +1,7 @@
+print('Calcula la hipotenusa con el valor a y b de tu triangulo')
+numero_a = float(input('ingresa el numero a: '))
+numero_b = float(input('ingresa el numero b: '))
+
+hipotenusa = (numero_a ** 2 +numero_b ** 2) ** 0.5
+
+print(f'La hipotenusa del triangulo es: {hipotenusa}')
